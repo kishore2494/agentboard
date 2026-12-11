@@ -1,0 +1,11 @@
+__pycache__/
+.DS_Store
+*.pyc
+sync.json
+sync.token
+boards/
+sessions/
+remote/
+commands.json
+board.html
+*.log
